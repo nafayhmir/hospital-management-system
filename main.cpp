@@ -4,7 +4,7 @@ using namespace std;
 #include <fstream>
 #include <iomanip>
 #include <cstring>
-#include "whydontihavec11.h"
+#include "compatibility.h"
 
 
 class Patient
